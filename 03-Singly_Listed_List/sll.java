@@ -1,4 +1,4 @@
-public class Insert_node_at_the_beginning_of_a_SinglyLinkedList {
+public class sll.insertFirst(11);t {
 
     private ListNode head;
 
